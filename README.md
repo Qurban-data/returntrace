@@ -2,7 +2,13 @@
 
 Traces returned units back to the purchase they came from, in pure PostgreSQL.
 
-**Live report:** https://qurban-data.github.io/returntrace/
+**Live dashboard:** https://qurban-data.github.io/returntrace/
+
+[![Overview](og-1.png)](https://qurban-data.github.io/returntrace/)
+
+| [![Trace a return](og-2.png)](https://qurban-data.github.io/returntrace/trace.html) | [![Customers](og-3.png)](https://qurban-data.github.io/returntrace/customers.html) |
+|---|---|
+| Trace a return | Customers |
 
 ## The problem
 
@@ -40,6 +46,7 @@ Only window functions and one range join are used. No recursion, no loops.
 | `06_basket_lift.sql` | pruned self-join, support, confidence, lift |
 | `07_customer_value.sql` | gaps and islands, rank shift |
 | `08_naive_comparison.sql` | measures the error of the shortcut |
+| `09_dashboard.sql`, `export.py`, `build_page.py` | data and pages of the dashboard |
 
 ## Run
 
@@ -47,6 +54,7 @@ Only window functions and one range join are used. No recursion, no loops.
 export DATABASE_URL=postgresql://localhost/returntrace
 ./run.sh
 pip install psycopg2-binary && python tests/check_fifo.py
+python export.py && python build_page.py   # dashboard
 ```
 
 `run.sh` downloads the data. The GitHub Action repeats the build and both checks on every push.
