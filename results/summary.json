@@ -1,0 +1,783 @@
+{
+ "rank": [
+  {
+   "customer_id": 14646,
+   "gross": 279138.02,
+   "net": 278778.02,
+   "gross_rank": 1,
+   "net_rank": 1
+  },
+  {
+   "customer_id": 18102,
+   "gross": 259657.3,
+   "net": 259657.3,
+   "gross_rank": 2,
+   "net_rank": 2
+  },
+  {
+   "customer_id": 17450,
+   "gross": 194390.79,
+   "net": 189575.43,
+   "gross_rank": 3,
+   "net_rank": 3
+  },
+  {
+   "customer_id": 16446,
+   "gross": 168472.5,
+   "net": 2.9,
+   "gross_rank": 4,
+   "net_rank": 4324
+  },
+  {
+   "customer_id": 14911,
+   "gross": 136161.83,
+   "net": 128717.9,
+   "gross_rank": 5,
+   "net_rank": 4
+  },
+  {
+   "customer_id": 12415,
+   "gross": 124564.53,
+   "net": 123658.45,
+   "gross_rank": 6,
+   "net_rank": 5
+  },
+  {
+   "customer_id": 14156,
+   "gross": 116560.08,
+   "net": 113692.56,
+   "gross_rank": 7,
+   "net_rank": 6
+  },
+  {
+   "customer_id": 17511,
+   "gross": 91062.38,
+   "net": 88378.65,
+   "gross_rank": 8,
+   "net_rank": 7
+  },
+  {
+   "customer_id": 12346,
+   "gross": 77183.6,
+   "net": 0.0,
+   "gross_rank": 9,
+   "net_rank": 4325
+  },
+  {
+   "customer_id": 16029,
+   "gross": 72708.09,
+   "net": 60234.81,
+   "gross_rank": 10,
+   "net_rank": 10
+  }
+ ],
+ "days": [
+  {
+   "ord": 1,
+   "label": "Under 1 day",
+   "matches": 480,
+   "units": 171887,
+   "value": 278095.09
+  },
+  {
+   "ord": 2,
+   "label": "1–7 days",
+   "matches": 1484,
+   "units": 14921,
+   "value": 30799.25
+  },
+  {
+   "ord": 3,
+   "label": "7–30 days",
+   "matches": 2271,
+   "units": 20022,
+   "value": 44790.91
+  },
+  {
+   "ord": 4,
+   "label": "30–90 days",
+   "matches": 1536,
+   "units": 16605,
+   "value": 35776.05
+  },
+  {
+   "ord": 5,
+   "label": "Over 90 days",
+   "matches": 2137,
+   "units": 25529,
+   "value": 58676.46
+  }
+ ],
+ "cohort": [
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 0,
+   "active": 881,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 1,
+   "active": 322,
+   "retention": 36.5
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 2,
+   "active": 285,
+   "retention": 32.3
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 3,
+   "active": 337,
+   "retention": 38.3
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 4,
+   "active": 318,
+   "retention": 36.1
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 5,
+   "active": 351,
+   "retention": 39.8
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 6,
+   "active": 318,
+   "retention": 36.1
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 7,
+   "active": 307,
+   "retention": 34.8
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 8,
+   "active": 311,
+   "retention": 35.3
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 9,
+   "active": 346,
+   "retention": 39.3
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 10,
+   "active": 329,
+   "retention": 37.3
+  },
+  {
+   "cohort": "2010-12-01",
+   "customers": 881,
+   "age": 11,
+   "active": 442,
+   "retention": 50.2
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 0,
+   "active": 415,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 1,
+   "active": 90,
+   "retention": 21.7
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 2,
+   "active": 112,
+   "retention": 27.0
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 3,
+   "active": 96,
+   "retention": 23.1
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 4,
+   "active": 133,
+   "retention": 32.0
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 5,
+   "active": 121,
+   "retention": 29.2
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 6,
+   "active": 104,
+   "retention": 25.1
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 7,
+   "active": 101,
+   "retention": 24.3
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 8,
+   "active": 124,
+   "retention": 29.9
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 9,
+   "active": 137,
+   "retention": 33.0
+  },
+  {
+   "cohort": "2011-01-01",
+   "customers": 415,
+   "age": 10,
+   "active": 153,
+   "retention": 36.9
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 0,
+   "active": 381,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 1,
+   "active": 71,
+   "retention": 18.6
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 2,
+   "active": 71,
+   "retention": 18.6
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 3,
+   "active": 109,
+   "retention": 28.6
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 4,
+   "active": 103,
+   "retention": 27.0
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 5,
+   "active": 93,
+   "retention": 24.4
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 6,
+   "active": 97,
+   "retention": 25.5
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 7,
+   "active": 104,
+   "retention": 27.3
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 8,
+   "active": 94,
+   "retention": 24.7
+  },
+  {
+   "cohort": "2011-02-01",
+   "customers": 381,
+   "age": 9,
+   "active": 116,
+   "retention": 30.4
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 0,
+   "active": 450,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 1,
+   "active": 66,
+   "retention": 14.7
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 2,
+   "active": 112,
+   "retention": 24.9
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 3,
+   "active": 88,
+   "retention": 19.6
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 4,
+   "active": 101,
+   "retention": 22.4
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 5,
+   "active": 76,
+   "retention": 16.9
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 6,
+   "active": 120,
+   "retention": 26.7
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 7,
+   "active": 104,
+   "retention": 23.1
+  },
+  {
+   "cohort": "2011-03-01",
+   "customers": 450,
+   "age": 8,
+   "active": 126,
+   "retention": 28.0
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 0,
+   "active": 300,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 1,
+   "active": 64,
+   "retention": 21.3
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 2,
+   "active": 61,
+   "retention": 20.3
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 3,
+   "active": 63,
+   "retention": 21.0
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 4,
+   "active": 59,
+   "retention": 19.7
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 5,
+   "active": 69,
+   "retention": 23.0
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 6,
+   "active": 65,
+   "retention": 21.7
+  },
+  {
+   "cohort": "2011-04-01",
+   "customers": 300,
+   "age": 7,
+   "active": 78,
+   "retention": 26.0
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 0,
+   "active": 283,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 1,
+   "active": 55,
+   "retention": 19.4
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 2,
+   "active": 49,
+   "retention": 17.3
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 3,
+   "active": 49,
+   "retention": 17.3
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 4,
+   "active": 59,
+   "retention": 20.8
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 5,
+   "active": 65,
+   "retention": 23.0
+  },
+  {
+   "cohort": "2011-05-01",
+   "customers": 283,
+   "age": 6,
+   "active": 75,
+   "retention": 26.5
+  },
+  {
+   "cohort": "2011-06-01",
+   "customers": 243,
+   "age": 0,
+   "active": 243,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-06-01",
+   "customers": 243,
+   "age": 1,
+   "active": 42,
+   "retention": 17.3
+  },
+  {
+   "cohort": "2011-06-01",
+   "customers": 243,
+   "age": 2,
+   "active": 38,
+   "retention": 15.6
+  },
+  {
+   "cohort": "2011-06-01",
+   "customers": 243,
+   "age": 3,
+   "active": 65,
+   "retention": 26.7
+  },
+  {
+   "cohort": "2011-06-01",
+   "customers": 243,
+   "age": 4,
+   "active": 56,
+   "retention": 23.0
+  },
+  {
+   "cohort": "2011-06-01",
+   "customers": 243,
+   "age": 5,
+   "active": 80,
+   "retention": 32.9
+  },
+  {
+   "cohort": "2011-07-01",
+   "customers": 187,
+   "age": 0,
+   "active": 187,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-07-01",
+   "customers": 187,
+   "age": 1,
+   "active": 33,
+   "retention": 17.6
+  },
+  {
+   "cohort": "2011-07-01",
+   "customers": 187,
+   "age": 2,
+   "active": 38,
+   "retention": 20.3
+  },
+  {
+   "cohort": "2011-07-01",
+   "customers": 187,
+   "age": 3,
+   "active": 42,
+   "retention": 22.5
+  },
+  {
+   "cohort": "2011-07-01",
+   "customers": 187,
+   "age": 4,
+   "active": 51,
+   "retention": 27.3
+  },
+  {
+   "cohort": "2011-08-01",
+   "customers": 169,
+   "age": 0,
+   "active": 169,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-08-01",
+   "customers": 169,
+   "age": 1,
+   "active": 34,
+   "retention": 20.1
+  },
+  {
+   "cohort": "2011-08-01",
+   "customers": 169,
+   "age": 2,
+   "active": 40,
+   "retention": 23.7
+  },
+  {
+   "cohort": "2011-08-01",
+   "customers": 169,
+   "age": 3,
+   "active": 41,
+   "retention": 24.3
+  },
+  {
+   "cohort": "2011-09-01",
+   "customers": 297,
+   "age": 0,
+   "active": 297,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-09-01",
+   "customers": 297,
+   "age": 1,
+   "active": 70,
+   "retention": 23.6
+  },
+  {
+   "cohort": "2011-09-01",
+   "customers": 297,
+   "age": 2,
+   "active": 91,
+   "retention": 30.6
+  },
+  {
+   "cohort": "2011-10-01",
+   "customers": 356,
+   "age": 0,
+   "active": 356,
+   "retention": 100.0
+  },
+  {
+   "cohort": "2011-10-01",
+   "customers": 356,
+   "age": 1,
+   "active": 84,
+   "retention": 23.6
+  },
+  {
+   "cohort": "2011-11-01",
+   "customers": 322,
+   "age": 0,
+   "active": 322,
+   "retention": 100.0
+  }
+ ],
+ "basket": [
+  {
+   "product_a": "REGENCY TEA PLATE GREEN",
+   "product_b": "REGENCY TEA PLATE PINK",
+   "baskets": 199,
+   "support": 1.09,
+   "confidence": 90.0,
+   "lift": 61.8
+  },
+  {
+   "product_a": "JAM JAR WITH PINK LID",
+   "product_b": "JAM JAR WITH GREEN LID",
+   "baskets": 153,
+   "support": 0.83,
+   "confidence": 74.3,
+   "lift": 55.8
+  },
+  {
+   "product_a": "REGENCY SUGAR BOWL GREEN",
+   "product_b": "REGENCY MILK JUG PINK",
+   "baskets": 200,
+   "support": 1.09,
+   "confidence": 76.0,
+   "lift": 52.4
+  },
+  {
+   "product_a": "GARAGE KEY FOB",
+   "product_b": "KEY FOB , SHED",
+   "baskets": 164,
+   "support": 0.89,
+   "confidence": 75.2,
+   "lift": 52.0
+  },
+  {
+   "product_a": "SET OF 3 WOODEN TREE DECORATIONS",
+   "product_b": "SET OF 3 WOODEN STOCKING DECORATION",
+   "baskets": 181,
+   "support": 0.99,
+   "confidence": 73.9,
+   "lift": 49.6
+  },
+  {
+   "product_a": "REGENCY TEA PLATE ROSES",
+   "product_b": "REGENCY TEA PLATE PINK",
+   "baskets": 193,
+   "support": 1.05,
+   "confidence": 87.3,
+   "lift": 49.6
+  },
+  {
+   "product_a": "KEY FOB , SHED",
+   "product_b": "KEY FOB , BACK DOOR",
+   "baskets": 165,
+   "support": 0.9,
+   "confidence": 70.5,
+   "lift": 48.8
+  },
+  {
+   "product_a": "SET/10 PINK POLKADOT PARTY CANDLES",
+   "product_b": "SET/10 BLUE POLKADOT PARTY CANDLES",
+   "baskets": 180,
+   "support": 0.98,
+   "confidence": 80.0,
+   "lift": 48.6
+  }
+ ],
+ "prod": [
+  {
+   "product": "MEDIUM CERAMIC TOP STORAGE JAR",
+   "buyers": 138,
+   "sold": 77916,
+   "returned": 74494.0,
+   "return_rate": 95.61
+  },
+  {
+   "product": "HERB MARKER BASIL",
+   "buyers": 133,
+   "sold": 3325,
+   "returned": 1527.0,
+   "return_rate": 45.92
+  },
+  {
+   "product": "OCEAN SCENT CANDLE IN JEWELLED BOX",
+   "buyers": 54,
+   "sold": 968,
+   "returned": 399.0,
+   "return_rate": 41.22
+  },
+  {
+   "product": "SMALL WHITE RETROSPOT MUG IN BOX",
+   "buyers": 64,
+   "sold": 710,
+   "returned": 284.0,
+   "return_rate": 40.0
+  },
+  {
+   "product": "VANILLA SCENT CANDLE JEWELLED BOX",
+   "buyers": 63,
+   "sold": 1374,
+   "returned": 504.0,
+   "return_rate": 36.68
+  },
+  {
+   "product": "SMALL RED RETROSPOT MUG IN BOX",
+   "buyers": 62,
+   "sold": 873,
+   "returned": 294.0,
+   "return_rate": 33.68
+  },
+  {
+   "product": "FELTCRAFT DOLL MOLLY",
+   "buyers": 211,
+   "sold": 4464,
+   "returned": 1444.0,
+   "return_rate": 32.35
+  },
+  {
+   "product": "FAIRY CAKE FLANNEL ASSORTED COLOUR",
+   "buyers": 160,
+   "sold": 10070,
+   "returned": 3150.0,
+   "return_rate": 31.28
+  }
+ ]
+}

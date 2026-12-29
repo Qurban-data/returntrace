@@ -1,0 +1,37 @@
+                                                       QUERY PLAN                                                       
+------------------------------------------------------------------------------------------------------------------------
+ Merge Join (actual rows=7908 loops=1)
+   Merge Cond: ((r.customer_id = p.customer_id) AND (r.stock_code = p.stock_code))
+   Join Filter: (((p.hi - (p.units)::numeric) < r.hi) AND ((r.hi - (r.units)::numeric) < p.hi))
+   Rows Removed by Join Filter: 14358
+   CTE spans
+     ->  WindowAgg (actual rows=399656 loops=1)
+           ->  Incremental Sort (actual rows=399656 loops=1)
+                 Sort Key: split.customer_id, split.stock_code, split.is_credit, split.ts, split.line_id
+                 Presorted Key: split.customer_id, split.stock_code
+                 Full-sort Groups: 12166  Sort Method: quicksort  Average Memory: 27kB  Peak Memory: 27kB
+                 Pre-sorted Groups: 12  Sort Method: quicksort  Average Memory: 26kB  Peak Memory: 26kB
+                 ->  Subquery Scan on split (actual rows=399656 loops=1)
+                       ->  WindowAgg (actual rows=399656 loops=1)
+                             ->  Subquery Scan on floor_line (actual rows=399656 loops=1)
+                                   ->  WindowAgg (actual rows=399656 loops=1)
+                                         ->  WindowAgg (actual rows=399656 loops=1)
+                                               ->  Index Only Scan using line_fifo on line (actual rows=399656 loops=1)
+                                                     Heap Fetches: 399656
+   ->  Sort (actual rows=7455 loops=1)
+         Sort Key: r.customer_id, r.stock_code
+         Sort Method: quicksort  Memory: 658kB
+         ->  CTE Scan on spans r (actual rows=7455 loops=1)
+               Filter: (is_credit AND (units > 0))
+               Rows Removed by Filter: 392201
+   ->  Materialize (actual rows=395680 loops=1)
+         ->  Sort (actual rows=390361 loops=1)
+               Sort Key: p.customer_id, p.stock_code
+               Sort Method: external merge  Disk: 16896kB
+               ->  CTE Scan on spans p (actual rows=391150 loops=1)
+                     Filter: (NOT is_credit)
+                     Rows Removed by Filter: 8506
+ Planning Time: 0.789 ms
+ Execution Time: 1188.079 ms
+(33 rows)
+
